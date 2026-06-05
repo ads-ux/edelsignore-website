@@ -77,9 +77,8 @@ nav.menu a:hover{color:var(--orange)}
 
 /* hero */
 .hero{background:
-  linear-gradient(110deg,rgba(13,27,44,.96) 0%,rgba(19,40,63,.88) 55%,rgba(29,58,92,.72) 100%),
-  repeating-linear-gradient(0deg,transparent 0 39px,rgba(255,255,255,.05) 39px 40px),
-  repeating-linear-gradient(90deg,transparent 0 39px,rgba(255,255,255,.05) 39px 40px),
+  linear-gradient(100deg,rgba(13,27,44,.95) 0%,rgba(19,40,63,.86) 50%,rgba(19,40,63,.55) 100%),
+  url('img-hero.jpg') center 35%/cover no-repeat,
   var(--navy);
   color:#fff;padding:96px 0 88px}
 .hero .kicker{color:#ffb277}
@@ -111,12 +110,23 @@ nav.menu a:hover{color:var(--orange)}
 
 /* services */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:42px}
-.svc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:30px 26px;transition:.2s}
+.svc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:0;overflow:hidden;transition:.2s}
 .svc:hover{box-shadow:0 10px 28px rgba(19,40,63,.10);transform:translateY(-3px)}
-.svc .ico{width:52px;height:52px;border-radius:8px;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.svc>img{width:100%;height:172px;object-fit:cover;display:block}
+.svc-body{padding:22px 26px 28px}
+.svc .ico{width:52px;height:52px;border-radius:8px;background:var(--navy);display:flex;align-items:center;justify-content:center;margin:-48px 0 14px;position:relative;border:3px solid #fff}
 .svc .ico svg{width:28px;height:28px;stroke:#ffb277}
 .svc h3{font-size:19px;margin-bottom:8px}
 .svc p{font-size:15px;color:var(--mut)}
+/* work gallery */
+.work{background:var(--bg)}
+.work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:42px}
+.work-card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.work-card img{width:100%;height:200px;object-fit:cover;display:block}
+.work-card p{font-size:13.5px;color:var(--mut);padding:12px 16px 14px;line-height:1.45}
+.work-card b{display:block;color:var(--navy);font-size:14.5px;margin-bottom:2px}
+@media(max-width:920px){.work-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.work-grid{grid-template-columns:1fr}}
 
 /* industries */
 .ind{background:var(--navy);color:#fff}
@@ -304,34 +314,52 @@ footer a:hover{color:#ffb277}
     <p class="lead">We do one thing: commercial and industrial plumbing. No residential. No distractions.</p>
     <div class="svc-grid">
       <div class="svc">
+        <img src="img-newconstruction.jpg" alt="Excavation for underground plumbing inside a new industrial building" loading="lazy">
+        <div class="svc-body">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></div>
         <h3>New Construction Plumbing</h3>
         <p>Complete plumbing systems for new commercial, industrial and institutional buildings — underground rough-in through fixtures, coordinated to your schedule.</p>
+        </div>
       </div>
       <div class="svc">
+        <img src="img-industrial.jpg" alt="Overhead process piping installed in an industrial facility" loading="lazy">
+        <div class="svc-body">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M2 20h20M4 20V9h6v11M14 20V4h6v16"/></svg></div>
         <h3>Industrial &amp; Process Plumbing</h3>
         <p>Process water, compressed-air drains, washdown systems, sanitary drainage and floor drains for manufacturing and food-processing facilities.</p>
+        </div>
       </div>
       <div class="svc">
+        <img src="img-fitups.jpg" alt="Finished commercial mechanical room with hot water and piping systems" loading="lazy">
+        <div class="svc-body">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 4h16v6H4zM4 14h7v6H4zM15 14h5v6h-5z"/></svg></div>
         <h3>Tenant Fit-Ups &amp; Renovations</h3>
         <p>Fast, clean plumbing for tenant improvements, building conversions and commercial renovations — in occupied buildings, around your tenants.</p>
+        </div>
       </div>
       <div class="svc">
+        <img src="img-siteservices.jpg" alt="Crew installing underground site services with crane support" loading="lazy">
+        <div class="svc-body">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M5 8l7-5 7 5M7 21h10"/></svg></div>
         <h3>Site Services &amp; Underground</h3>
         <p>Water and sanitary services, storm connections and underground rough-in — keeping pace with steel and precast erection schedules.</p>
+        </div>
       </div>
       <div class="svc">
+        <img src="img-backflow.jpg" alt="Commercial backflow preventer assembly on a building water service" loading="lazy">
+        <div class="svc-body">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
         <h3>Backflow Prevention Testing</h3>
         <p>Certified annual testing, 5-year surveys and reporting under Brantford Ch. 649, Hamilton By-law 10-103 and municipal programs across the region.</p>
+        </div>
       </div>
       <div class="svc">
+        <img src="img-compliance.jpg" alt="Mechanical platform with commercial water treatment equipment" loading="lazy">
+        <div class="svc-body">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M9 12l2 2 4-5M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div>
         <h3>Compliance &amp; Capital Plumbing</h3>
         <p>TMV and hot-water compliance for long-term care, grease interceptor work, and planned capital replacements for institutional facility managers.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -372,8 +400,35 @@ footer a:hover{color:#ffb277}
   </div>
 </section>
 
+<!-- RECENT WORK -->
+<section class="work" id="work">
+  <div class="wrap">
+    <span class="kicker">Recent work</span>
+    <h2>From our job sites — not stock photos.</h2>
+    <p class="lead">A sample of recent commercial and industrial plumbing work across the Brantford–Brant corridor.</p>
+    <div class="work-grid">
+      <div class="work-card">
+        <img src="img-work1.jpg" alt="Excavator trenching for underground plumbing inside a large industrial warehouse" loading="lazy">
+        <p><b>Underground rough-in</b>In-slab sanitary and water mains trenched and laid inside a new industrial build.</p>
+      </div>
+      <div class="work-card">
+        <img src="img-work2.jpg" alt="Excavation equipment working inside a commercial building under construction" loading="lazy">
+        <p><b>Interior excavation</b>Plumbing excavation coordinated around structure and pour schedules.</p>
+      </div>
+      <div class="work-card">
+        <img src="img-work3.jpg" alt="Exterior site services installation beside precast wall panels" loading="lazy">
+        <p><b>Site services</b>Water and sanitary connections installed tight to precast erection timelines.</p>
+      </div>
+      <div class="work-card">
+        <img src="img-work4.jpg" alt="Plumber installing overhead piping from a lift in an industrial facility" loading="lazy">
+        <p><b>Overhead distribution</b>Suspended piping installed from lifts in open industrial ceilings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- PROCESS -->
-<section class="process" id="process">
+<section id="process">
   <div class="wrap">
     <span class="kicker">How we work</span>
     <h2>From bid invitation to closeout</h2>
